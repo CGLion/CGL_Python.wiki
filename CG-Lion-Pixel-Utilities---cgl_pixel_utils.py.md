@@ -5,23 +5,18 @@
 **Compound type hint aliases:**
 
 **Int2**:
-
 Tuple[int, int]
 
 **Float2**:
-
 Tuple[float, float]
 
 **List_Int**:
-
 List[int]
 
 **List_Int2**:
-
 List[Tuple[int, int]]
 
 **List_List_Int**:
-
 List[List[int]]
 
 
