@@ -1,6 +1,7 @@
 **cgl_pixel_utils** is a collection of pixel utility and rasterization functions:
 
 **cgl_fill_int_range**(begin: int, end: int, ends: bool = True) -> List_Int:
+
     Returns a list of all integers in the range: begin - end regardless of direction.
     :param begin: int - range start number
     :param end: int - range end number
