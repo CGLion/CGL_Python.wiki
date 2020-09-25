@@ -1,4 +1,4 @@
-**cgl_pixel_utils** is a collection of pixel utility and rasterization functions:
+**cgl_pixel_utils.py** is a collection of pixel utility and rasterization functions:
 
 
 
