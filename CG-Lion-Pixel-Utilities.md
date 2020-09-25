@@ -20,13 +20,15 @@ List[Tuple[int, int]]
 List[List[int]]
 
 
+**Funtions:**
+
 **cgl_fill_int_range**(begin: int, end: int, ends: bool = True) -> List_Int:
 
     Returns a list of all integers in the range: begin - end regardless of direction.
-    :param begin: int - range start number
-    :param end: int - range end number
-    :param ends: bool - when true the list will contain the begin and end numbers
-    :return: List[int]
+    param begin: int - range start number
+    param end: int - range end number
+    param ends: bool - when true the list will contain the begin and end numbers
+    return: List[int]
 
 
 **cgl_det**(p0: Int2, p1: Int2, p2: Int2) -> int:
