@@ -1,4 +1,4 @@
-CGL_Python is CG-Lion Studio's python utility library, currently in its early stages.
+**CGL_Python** is CG-Lion Studio's python utility library, currently in its early stages.
 
 At the moment, CGL_Python contains a single module:
 
